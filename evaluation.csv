@@ -1,0 +1,9 @@
+Requirement / test area,Test evidence,Actual result
+"CLI interaction, prompt handling and clean exit",test_valid_text_fixture,PASS
+Client/server/provider boundary and API-key location,README.md,Documented in README architecture diagram; manual review required
+OpenAI config checked locally before network access,test_missing_openai_key_fails_locally,PASS
+Gemini provider selector rejects unknown names,test_unknown_provider_rejected,PASS
+"Valid, empty and exception response fixtures",test_valid_text_fixture,PASS
+Independent conversation objects remain separate,test_two_conversations_are_independent,PASS
+Three async chunks combine; interrupted stream is detected,test_stream_combines_three_chunks,PASS
+"Boundary/regression: empty, single chunk, duplicate messages and invalid role",test_single_chunk_stream,PASS

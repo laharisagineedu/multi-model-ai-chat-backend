@@ -1,0 +1,30 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_config_present (test_chat_backend.ChatBackendTests.test_config_present) ... ok
+test_conversation_rejects_invalid_role (test_chat_backend.ChatBackendTests.test_conversation_rejects_invalid_role) ... ok
+test_duplicate_messages_are_preserved_in_order (test_chat_backend.ChatBackendTests.test_duplicate_messages_are_preserved_in_order) ... ok
+test_empty_prompt_result_contract (test_chat_backend.ChatBackendTests.test_empty_prompt_result_contract) ... ok
+test_empty_text_fixture (test_chat_backend.ChatBackendTests.test_empty_text_fixture) ... ok
+test_exception_fixture_is_normalized (test_chat_backend.ChatBackendTests.test_exception_fixture_is_normalized) ... ok
+test_interrupted_stream_raises (test_chat_backend.ChatBackendTests.test_interrupted_stream_raises) ... ok
+test_missing_gemini_key_fails_locally (test_chat_backend.ChatBackendTests.test_missing_gemini_key_fails_locally) ... ok
+test_missing_openai_key_fails_locally (test_chat_backend.ChatBackendTests.test_missing_openai_key_fails_locally) ... ok
+test_provider_name_whitespace_and_case (test_chat_backend.ChatBackendTests.test_provider_name_whitespace_and_case) ... ok
+test_single_chunk_stream (test_chat_backend.ChatBackendTests.test_single_chunk_stream) ... ok
+test_stream_combines_three_chunks (test_chat_backend.ChatBackendTests.test_stream_combines_three_chunks) ... ok
+test_two_conversations_are_independent (test_chat_backend.ChatBackendTests.test_two_conversations_are_independent) ... ok
+test_unknown_provider_rejected (test_chat_backend.ChatBackendTests.test_unknown_provider_rejected) ... ok
+test_valid_text_fixture (test_chat_backend.ChatBackendTests.test_valid_text_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.002s
+
+OK
